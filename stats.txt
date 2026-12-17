@@ -1,0 +1,8 @@
+dsatur_k vs tabu_k: nonzero=9, p=0.007421
+wp_k vs dsatur_k: nonzero=11, p=0.002686
+dsatur_ms vs tabu_ms: nonzero=18, p=7.629e-06
+instances solved optimally by ILP: 10
+wp: optimal on 4/10, mean gap 1.50, median ms 0.004
+dsatur: optimal on 7/10, mean gap 0.80, median ms 0.008
+tabu: optimal on 10/10, mean gap 0.00, median ms 29.317
+ILP median ms (solved): 118.6
